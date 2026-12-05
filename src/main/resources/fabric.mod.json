@@ -1,13 +1,14 @@
+
 {
   "schemaVersion": 1,
-  "id": "tutorgrief_custom_hud",
+  "id": "tutor_visuals",
   "version": "${version}",
-  "name": "TuTorGrief Custom HUD",
-  "description": "Custom icy HUD for TuTorGrief",
+  "name": "TuTor Visuals",
+  "description": "Custom Purple Dark Glass HUD",
   "environment": "client",
   "entrypoints": {
     "client": [
-      "ru.tutorgrief.hud.TuTorGriefHUD"
+      "ru.tutorgrief.hud.TuTorVisuals"
     ]
   },
   "depends": {
