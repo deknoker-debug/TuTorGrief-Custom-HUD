@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "tutorgrief_custom_hud",
+  "version": "${version}",
+  "name": "TuTorGrief Custom HUD",
+  "description": "Custom icy HUD for TuTorGrief",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.tutorgrief.hud.TuTorGriefHUD"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
